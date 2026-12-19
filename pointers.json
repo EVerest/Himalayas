@@ -597,6 +597,12 @@
       "tracks": "stable/2026.10",
       "sha": "dafa71acf01afbc7e7f7846e9a236548e5b3092e",
       "moved_at": "2026-12-18T03:17:07Z"
+    },
+    {
+      "pointer": "testing/main",
+      "tracks": "main",
+      "sha": "f9d8632698f3105ca37d273dfc589ff0704ed2ab",
+      "moved_at": "2026-12-19T03:16:12Z"
     }
   ]
 }
